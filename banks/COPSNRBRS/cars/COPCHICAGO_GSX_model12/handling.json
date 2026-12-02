@@ -36,17 +36,17 @@
     "wheels": {
       "clean": {
         "png": "../../shared/textures/chicago/wheelclean.png",
-        "set": 56,
+        "set": 1,
         "island": "auto"
       },
       "damaged": {
         "png": "../../shared/textures/chicago/wheeldam.png",
-        "set": 56,
+        "set": 1,
         "island": "auto"
       },
       "fast": {
         "png": "../../shared/textures/chicago/wheelfast.png",
-        "set": 56,
+        "set": 1,
         "island": "auto"
       }
     }
