@@ -1022,16 +1022,40 @@
     {
      "id": 11,
      "rect": [
+      128,
       0,
+      192,
+      64
+     ],
+     "src": null,
+     "kind": "wheel",
+     "variant": "clean"
+    },
+    {
+     "id": 12,
+     "rect": [
+      192,
       0,
+      256,
+      64
+     ],
+     "src": null,
+     "kind": "wheel",
+     "variant": "damaged"
+    },
+    {
+     "id": 13,
+     "rect": [
+      0,
+      64,
       256,
       256
      ],
      "src": null
     }
    ],
-   "size": 33412,
-   "ncluts": 12,
+   "size": 33476,
+   "ncluts": 14,
    "bin": "pages/PAGE_1.bin",
    "source": {
     "image": "PAGE_1.png",
@@ -1060,6 +1084,28 @@
        64,
        0,
        128,
+       64
+      ]
+     },
+     {
+      "variant": "clean",
+      "image": "wheelclean.png",
+      "sha256": "a7e3ece13c3be4e489b7f421b74a0d2eb6fd7069e8b39c7dfec614b934b9074f",
+      "island": [
+       128,
+       0,
+       192,
+       64
+      ]
+     },
+     {
+      "variant": "damaged",
+      "image": "wheeldam.png",
+      "sha256": "df8d66eeb3d18b581d6b7713d0b4e4bbd9c45f3bb957e88740e1f48d63196135",
+      "island": [
+       192,
+       0,
+       256,
        64
       ]
      }
@@ -26709,424 +26755,8 @@
   },
   {
    "set": 56,
-   "clut_rects": [
-    {
-     "id": 0,
-     "rect": [
-      63,
-      45,
-      101,
-      96
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      25,
-      45,
-      64,
-      96
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      25,
-      0,
-      64,
-      47
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      29,
-      0,
-      64,
-      47
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      63,
-      0,
-      96,
-      46
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      95,
-      0,
-      128,
-      46
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      100,
-      0,
-      128,
-      46
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      0,
-      0,
-      30,
-      47
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      0,
-      0,
-      26,
-      46
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      0,
-      45,
-      30,
-      96
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      0,
-      46,
-      30,
-      96
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      95,
-      45,
-      128,
-      96
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      63,
-      0,
-      101,
-      46
-     ],
-     "src": 0
-    },
-    {
-     "id": 0,
-     "rect": [
-      0,
-      0,
-      128,
-      96
-     ],
-     "src": 0
-    },
-    {
-     "id": 2,
-     "rect": [
-      30,
-      96,
-      66,
-      128
-     ],
-     "src": 2
-    },
-    {
-     "id": 2,
-     "rect": [
-      0,
-      96,
-      51,
-      128
-     ],
-     "src": 2
-    },
-    {
-     "id": 2,
-     "rect": [
-      65,
-      96,
-      91,
-      128
-     ],
-     "src": 2
-    },
-    {
-     "id": 2,
-     "rect": [
-      50,
-      96,
-      77,
-      128
-     ],
-     "src": 2
-    },
-    {
-     "id": 2,
-     "rect": [
-      76,
-      96,
-      128,
-      128
-     ],
-     "src": 2
-    },
-    {
-     "id": 2,
-     "rect": [
-      101,
-      96,
-      128,
-      128
-     ],
-     "src": 2
-    },
-    {
-     "id": 2,
-     "rect": [
-      41,
-      96,
-      128,
-      128
-     ],
-     "src": 2
-    },
-    {
-     "id": 2,
-     "rect": [
-      48,
-      96,
-      128,
-      128
-     ],
-     "src": 2
-    },
-    {
-     "id": 2,
-     "rect": [
-      0,
-      96,
-      49,
-      128
-     ],
-     "src": 2
-    },
-    {
-     "id": 3,
-     "rect": [
-      163,
-      96,
-      219,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      156,
-      96,
-      191,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      157,
-      96,
-      191,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      190,
-      96,
-      221,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      190,
-      96,
-      220,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      128,
-      96,
-      157,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      128,
-      96,
-      164,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      218,
-      96,
-      255,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      225,
-      96,
-      256,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      128,
-      96,
-      158,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      219,
-      96,
-      256,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      220,
-      96,
-      256,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      191,
-      96,
-      226,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      156,
-      96,
-      192,
-      127
-     ],
-     "src": 3
-    },
-    {
-     "id": 3,
-     "rect": [
-      128,
-      96,
-      256,
-      128
-     ],
-     "src": 3
-    },
-    {
-     "id": 4,
-     "rect": [
-      128,
-      0,
-      192,
-      64
-     ],
-     "src": null,
-     "kind": "wheel",
-     "variant": "clean"
-    },
-    {
-     "id": 5,
-     "rect": [
-      192,
-      0,
-      256,
-      64
-     ],
-     "src": null,
-     "kind": "wheel",
-     "variant": "damaged"
-    },
-    {
-     "id": 6,
-     "rect": [
-      0,
-      95,
-      256,
-      256
-     ],
-     "src": null
-    }
-   ],
-   "size": 33252,
-   "ncluts": 7,
+   "size": 33060,
+   "ncluts": 1,
    "bin": "pages/PAGE_56.bin",
    "source": {
     "image": "PAGE_56.png",
@@ -27135,30 +26765,6 @@
     "chroma": null,
     "split": "auto",
     "max_error": null,
-    "wheels": [
-     {
-      "variant": "clean",
-      "image": "wheelclean.png",
-      "sha256": "a7e3ece13c3be4e489b7f421b74a0d2eb6fd7069e8b39c7dfec614b934b9074f",
-      "island": [
-       128,
-       0,
-       192,
-       64
-      ]
-     },
-     {
-      "variant": "damaged",
-      "image": "wheeldam.png",
-      "sha256": "df8d66eeb3d18b581d6b7713d0b4e4bbd9c45f3bb957e88740e1f48d63196135",
-      "island": [
-       192,
-       0,
-       256,
-       64
-      ]
-     }
-    ],
     "black": "080808",
     "islands": {
      "0": [
@@ -39825,30 +39431,6 @@
     {
      "id": 8,
      "rect": [
-      128,
-      96,
-      192,
-      160
-     ],
-     "src": null,
-     "kind": "wheel",
-     "variant": "clean"
-    },
-    {
-     "id": 9,
-     "rect": [
-      192,
-      96,
-      256,
-      160
-     ],
-     "src": null,
-     "kind": "wheel",
-     "variant": "damaged"
-    },
-    {
-     "id": 10,
-     "rect": [
       29,
       0,
       192,
@@ -39857,7 +39439,7 @@
      "src": null
     },
     {
-     "id": 11,
+     "id": 9,
      "rect": [
       128,
       0,
@@ -39867,28 +39449,28 @@
      "src": null
     },
     {
-     "id": 12,
+     "id": 10,
      "rect": [
       0,
       47,
-      256,
+      247,
       96
      ],
      "src": null
     },
     {
-     "id": 13,
+     "id": 11,
      "rect": [
       0,
-      127,
+      59,
       256,
       256
      ],
      "src": null
     }
    ],
-   "size": 33476,
-   "ncluts": 14,
+   "size": 33412,
+   "ncluts": 12,
    "bin": "pages/PAGE_67.bin",
    "source": {
     "image": "PAGE_67.png",
@@ -39897,30 +39479,6 @@
     "chroma": null,
     "split": "auto",
     "max_error": null,
-    "wheels": [
-     {
-      "variant": "clean",
-      "image": "wheelclean.png",
-      "sha256": "a7e3ece13c3be4e489b7f421b74a0d2eb6fd7069e8b39c7dfec614b934b9074f",
-      "island": [
-       128,
-       96,
-       192,
-       160
-      ]
-     },
-     {
-      "variant": "damaged",
-      "image": "wheeldam.png",
-      "sha256": "df8d66eeb3d18b581d6b7713d0b4e4bbd9c45f3bb957e88740e1f48d63196135",
-      "island": [
-       192,
-       96,
-       256,
-       160
-      ]
-     }
-    ],
     "black": "080808",
     "islands": {
      "0": [
@@ -40886,6 +40444,72 @@
  },
  "texture_moves": [
   {
+   "kind": "wheel",
+   "set": 1,
+   "reason": "texture id remapped",
+   "old": {
+    "rect": [
+     0,
+     0,
+     64,
+     64
+    ],
+    "tex_id": 9,
+    "clut_row": 9
+   },
+   "new": {
+    "rect": [
+     128,
+     0,
+     192,
+     64
+    ],
+    "tex_id": 11,
+    "clut_row": 11
+   }
+  },
+  {
+   "kind": "wheel",
+   "set": 1,
+   "reason": "texture id remapped",
+   "old": {
+    "rect": [
+     64,
+     0,
+     128,
+     64
+    ],
+    "tex_id": 10,
+    "clut_row": 10
+   },
+   "new": {
+    "rect": [
+     192,
+     0,
+     256,
+     64
+    ],
+    "tex_id": 12,
+    "clut_row": 12
+   }
+  },
+  {
+   "kind": "leftover",
+   "set": 1,
+   "reason": "new leftover island",
+   "old": null,
+   "new": {
+    "rect": [
+     0,
+     64,
+     256,
+     256
+    ],
+    "tex_id": 13,
+    "clut_row": 13
+   }
+  },
+  {
    "kind": "body",
    "set": 55,
    "reason": "texture id remapped",
@@ -41008,6 +40632,88 @@
     ],
     "tex_id": 7,
     "clut_row": 7
+   }
+  },
+  {
+   "kind": "leftover",
+   "set": 67,
+   "reason": "texture id remapped",
+   "old": {
+    "rect": [
+     29,
+     0,
+     192,
+     96
+    ],
+    "tex_id": 10,
+    "clut_row": 10
+   },
+   "new": {
+    "rect": [
+     29,
+     0,
+     192,
+     96
+    ],
+    "tex_id": 8,
+    "clut_row": 8
+   }
+  },
+  {
+   "kind": "leftover",
+   "set": 67,
+   "reason": "texture id remapped",
+   "old": {
+    "rect": [
+     128,
+     0,
+     256,
+     96
+    ],
+    "tex_id": 11,
+    "clut_row": 11
+   },
+   "new": {
+    "rect": [
+     128,
+     0,
+     256,
+     96
+    ],
+    "tex_id": 9,
+    "clut_row": 9
+   }
+  },
+  {
+   "kind": "leftover",
+   "set": 67,
+   "reason": "new leftover island",
+   "old": null,
+   "new": {
+    "rect": [
+     0,
+     47,
+     247,
+     96
+    ],
+    "tex_id": 10,
+    "clut_row": 10
+   }
+  },
+  {
+   "kind": "leftover",
+   "set": 67,
+   "reason": "new leftover island",
+   "old": null,
+   "new": {
+    "rect": [
+     0,
+     59,
+     256,
+     256
+    ],
+    "tex_id": 11,
+    "clut_row": 11
    }
   }
  ],
@@ -43243,36 +42949,36 @@
    "wheels": [
     {
      "variant": "clean",
-     "set": 67,
+     "set": 1,
      "island": [
       128,
-      96,
+      0,
       192,
-      160
+      64
      ],
-     "texid": 8
+     "texid": 11
     },
     {
      "variant": "damaged",
-     "set": 67,
+     "set": 1,
      "island": [
       192,
-      96,
+      0,
       256,
-      160
+      64
      ],
-     "texid": 9
+     "texid": 12
     },
     {
      "variant": "fast",
-     "set": 67,
+     "set": 1,
      "island": [
       192,
-      96,
+      0,
       256,
-      160
+      64
      ],
-     "texid": 9
+     "texid": 12
     }
    ]
   },
@@ -43363,36 +43069,36 @@
    "wheels": [
     {
      "variant": "clean",
-     "set": 56,
+     "set": 1,
      "island": [
       128,
       0,
       192,
       64
      ],
-     "texid": 4
+     "texid": 11
     },
     {
      "variant": "damaged",
-     "set": 56,
+     "set": 1,
      "island": [
       192,
       0,
       256,
       64
      ],
-     "texid": 5
+     "texid": 12
     },
     {
      "variant": "fast",
-     "set": 56,
+     "set": 1,
      "island": [
       192,
       0,
       256,
       64
      ],
-     "texid": 5
+     "texid": 12
     }
    ]
   }
@@ -43400,8 +43106,6 @@
  "wheel_sets": [
   1,
   4,
-  21,
-  56,
-  67
+  21
  ]
 }
